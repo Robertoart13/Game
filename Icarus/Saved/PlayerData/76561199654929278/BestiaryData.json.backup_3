@@ -1,0 +1,130 @@
+{
+	"BestiaryTracking": [
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Wild_Boar",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 54
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Moa",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 59
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Buffalo",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 21
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Forest_Wolf",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 56
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Horse",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 24
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Pronghorn",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 10
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Forest_Deer",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 25
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Caveworm",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 9
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Baby_Deer",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 3
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Bear",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 7
+		}
+	],
+	"FishTracking": [
+		{
+			"FishRow":
+			{
+				"RowName": "Fish_14",
+				"DataTableName": "D_FishData"
+			},
+			"MaxQuality": 33,
+			"MaxWeight": 4205,
+			"MaxLength": 327,
+			"CaughtCount": 3
+		},
+		{
+			"FishRow":
+			{
+				"RowName": "Fish_02",
+				"DataTableName": "D_FishData"
+			},
+			"MaxQuality": 36,
+			"MaxWeight": 5440,
+			"MaxLength": 483,
+			"CaughtCount": 6
+		},
+		{
+			"FishRow":
+			{
+				"RowName": "Fish_02_Var4",
+				"DataTableName": "D_FishData"
+			},
+			"MaxQuality": 25,
+			"MaxWeight": 3065,
+			"MaxLength": 297,
+			"CaughtCount": 2
+		},
+		{
+			"FishRow":
+			{
+				"RowName": "Fish_09",
+				"DataTableName": "D_FishData"
+			},
+			"MaxQuality": 30,
+			"MaxWeight": 6010,
+			"MaxLength": 538,
+			"CaughtCount": 5
+		}
+	]
+}

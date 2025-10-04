@@ -1,0 +1,111 @@
+{
+	"BestiaryTracking": [
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Wild_Boar",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 46
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Moa",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 35
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Buffalo",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 18
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Forest_Wolf",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 35
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Horse",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 14
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Pronghorn",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 5
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Forest_Deer",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 8
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Caveworm",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 6
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Baby_Deer",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 3
+		}
+	],
+	"FishTracking": [
+		{
+			"FishRow":
+			{
+				"RowName": "Fish_14",
+				"DataTableName": "D_FishData"
+			},
+			"MaxQuality": 33,
+			"MaxWeight": 4015,
+			"MaxLength": 327,
+			"CaughtCount": 2
+		},
+		{
+			"FishRow":
+			{
+				"RowName": "Fish_02",
+				"DataTableName": "D_FishData"
+			},
+			"MaxQuality": 31,
+			"MaxWeight": 2685,
+			"MaxLength": 278,
+			"CaughtCount": 1
+		},
+		{
+			"FishRow":
+			{
+				"RowName": "Fish_02_Var4",
+				"DataTableName": "D_FishData"
+			},
+			"MaxQuality": 25,
+			"MaxWeight": 3065,
+			"MaxLength": 297,
+			"CaughtCount": 1
+		}
+	]
+}

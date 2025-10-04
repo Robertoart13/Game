@@ -1,0 +1,42 @@
+{
+	"ProspectInfo":
+	{
+		"ProspectID": "ROART",
+		"ClaimedAccountID": "76561199654929278",
+		"ClaimedAccountCharacter": 0,
+		"ProspectDTKey": "Outpost002_Forest",
+		"FactionMissionDTKey": "None",
+		"LobbyName": "",
+		"ExpireTime": -1,
+		"ProspectState": "Active",
+		"AssociatedMembers": [
+			{
+				"AccountName": "ROART13",
+				"CharacterName": "ROART13",
+				"UserID": "76561199654929278",
+				"ChrSlot": 0,
+				"Experience": 168701,
+				"Status": "Prospect_Conifer",
+				"Settled": false,
+				"IsCurrentlyPlaying": false
+			}
+		],
+		"Cost": 0,
+		"Reward": 0,
+		"Difficulty": "Easy",
+		"Insurance": false,
+		"NoRespawns": false,
+		"ElapsedTime": 0,
+		"SelectedDropPoint": -1,
+		"CustomSettings": []
+	},
+	"ProspectBlob":
+	{
+		"Key": "",
+		"Hash": "",
+		"TotalLength": 0,
+		"DataLength": 0,
+		"UncompressedLength": 0,
+		"BinaryBlob": ""
+	}
+}

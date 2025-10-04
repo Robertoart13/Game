@@ -1,0 +1,346 @@
+{
+	"Loadouts": [
+		{
+			"EnviroSuit":
+			{
+				"ItemStaticData":
+				{
+					"RowName": "None",
+					"DataTableName": "D_ItemsStatic"
+				},
+				"ItemDynamicData": [],
+				"ItemCustomStats": [],
+				"CustomProperties":
+				{
+					"StaticWorldStats": [],
+					"StaticWorldHeldStats": [],
+					"Stats": [],
+					"Alterations": [],
+					"LivingItemSlots": []
+				},
+				"DatabaseGUID": "",
+				"ItemOwnerLookupId": -1,
+				"RuntimeTags":
+				{
+					"GameplayTags": []
+				}
+			},
+			"Dropship":
+			{
+				"Name": "",
+				"Type": "DropshipType_UndefinedID",
+				"DropshipID": 0,
+				"InUse": false,
+				"TOP_Part":
+				{
+					"ItemStaticRow": "",
+					"Properties": [],
+					"Stats": [],
+					"ID": ""
+				},
+				"MID_Part":
+				{
+					"ItemStaticRow": "",
+					"Properties": [],
+					"Stats": [],
+					"ID": ""
+				},
+				"BTM_Part":
+				{
+					"ItemStaticRow": "",
+					"Properties": [],
+					"Stats": [],
+					"ID": ""
+				}
+			},
+			"MetaItems": [
+				{
+					"ItemStaticData":
+					{
+						"RowName": "Survival_Backpack",
+						"DataTableName": "D_ItemsStatic"
+					},
+					"ItemDynamicData": [
+						{
+							"PropertyType": "ItemableStack",
+							"Value": 1
+						},
+						{
+							"PropertyType": "Durability",
+							"Value": 5500
+						}
+					],
+					"ItemCustomStats": [],
+					"CustomProperties":
+					{
+						"StaticWorldStats": [],
+						"StaticWorldHeldStats": [],
+						"Stats": [],
+						"Alterations": [],
+						"LivingItemSlots": []
+					},
+					"DatabaseGUID": "FEBFAFD34ADDBFEDF807F9B3AD6C7C98",
+					"ItemOwnerLookupId": -1,
+					"RuntimeTags":
+					{
+						"GameplayTags": []
+					}
+				}
+			],
+			"AssociatedProspect":
+			{
+				"ProspectID": "Arda",
+				"ClaimedAccountID": "76561199323658734",
+				"ClaimedAccountCharacter": 0,
+				"ProspectDTKey": "Outpost006_Olympus",
+				"FactionMissionDTKey": "",
+				"LobbyName": "",
+				"ExpireTime": -1,
+				"ProspectState": "Active",
+				"AssociatedMembers": [
+					{
+						"AccountName": "XKORP",
+						"CharacterName": "XKORP",
+						"UserID": "76561199323658734",
+						"ChrSlot": 0,
+						"Experience": 0,
+						"Status": "Prospect_Conifer",
+						"Settled": false,
+						"IsCurrentlyPlaying": true
+					}
+				],
+				"Cost": 0,
+				"Reward": 0,
+				"Difficulty": "Medium",
+				"Insurance": false,
+				"NoRespawns": false,
+				"ElapsedTime": 0,
+				"SelectedDropPoint": 12,
+				"CustomSettings": []
+			},
+			"HostedBy":
+			{
+				"LastHostType": "SteamP2P",
+				"SteamP2PHostId": "76561199323658734",
+				"DedicatedServerIP": "",
+				"CachedServerName": ""
+			},
+			"bInsured": false,
+			"bSettled": false,
+			"LoadoutClaimTime": 1759570170,
+			"ChrSlot": 0,
+			"Guid": "9D9749B349A780B858A7769D3FF19C58"
+		},
+		{
+			"EnviroSuit":
+			{
+				"ItemStaticData":
+				{
+					"RowName": "None",
+					"DataTableName": "D_ItemsStatic"
+				},
+				"ItemDynamicData": [],
+				"ItemCustomStats": [],
+				"CustomProperties":
+				{
+					"StaticWorldStats": [],
+					"StaticWorldHeldStats": [],
+					"Stats": [],
+					"Alterations": [],
+					"LivingItemSlots": []
+				},
+				"DatabaseGUID": "",
+				"ItemOwnerLookupId": -1,
+				"RuntimeTags":
+				{
+					"GameplayTags": []
+				}
+			},
+			"Dropship":
+			{
+				"Name": "",
+				"Type": "DropshipType_UndefinedID",
+				"DropshipID": 0,
+				"InUse": false,
+				"TOP_Part":
+				{
+					"ItemStaticRow": "",
+					"Properties": [],
+					"Stats": [],
+					"ID": ""
+				},
+				"MID_Part":
+				{
+					"ItemStaticRow": "",
+					"Properties": [],
+					"Stats": [],
+					"ID": ""
+				},
+				"BTM_Part":
+				{
+					"ItemStaticRow": "",
+					"Properties": [],
+					"Stats": [],
+					"ID": ""
+				}
+			},
+			"MetaItems": [],
+			"AssociatedProspect":
+			{
+				"ProspectID": "ROART",
+				"ClaimedAccountID": "76561199654929278",
+				"ClaimedAccountCharacter": 0,
+				"ProspectDTKey": "Outpost002_Forest",
+				"FactionMissionDTKey": "None",
+				"LobbyName": "",
+				"ExpireTime": -1,
+				"ProspectState": "Active",
+				"AssociatedMembers": [
+					{
+						"AccountName": "ROART13",
+						"CharacterName": "ROART13",
+						"UserID": "76561199654929278",
+						"ChrSlot": 0,
+						"Experience": 368701,
+						"Status": "Prospect_Conifer",
+						"Settled": false,
+						"IsCurrentlyPlaying": false
+					}
+				],
+				"Cost": 0,
+				"Reward": 0,
+				"Difficulty": "Easy",
+				"Insurance": false,
+				"NoRespawns": false,
+				"ElapsedTime": 0,
+				"SelectedDropPoint": -1,
+				"CustomSettings": []
+			},
+			"HostedBy":
+			{
+				"LastHostType": "LocalHost",
+				"SteamP2PHostId": "",
+				"DedicatedServerIP": "",
+				"CachedServerName": ""
+			},
+			"bInsured": false,
+			"bSettled": false,
+			"LoadoutClaimTime": 1759558643,
+			"ChrSlot": 0,
+			"Guid": "D735D34346A470132C5E8BAAE56DDBF1"
+		},
+		{
+			"EnviroSuit":
+			{
+				"ItemStaticData":
+				{
+					"RowName": "Envirosuit_Tier2",
+					"DataTableName": "D_ItemsStatic"
+				},
+				"ItemDynamicData": [
+					{
+						"PropertyType": "ItemableStack",
+						"Value": 1
+					}
+				],
+				"ItemCustomStats": [],
+				"CustomProperties":
+				{
+					"StaticWorldStats": [],
+					"StaticWorldHeldStats": [],
+					"Stats": [],
+					"Alterations": [],
+					"LivingItemSlots": []
+				},
+				"DatabaseGUID": "9343E3F74823D5E108E3F195622A1781",
+				"ItemOwnerLookupId": -1,
+				"RuntimeTags":
+				{
+					"GameplayTags": []
+				}
+			},
+			"Dropship":
+			{
+				"Name": "",
+				"Type": "DropshipType_UndefinedID",
+				"DropshipID": 0,
+				"InUse": false,
+				"TOP_Part":
+				{
+					"ItemStaticRow": "",
+					"Properties": [],
+					"Stats": [],
+					"ID": ""
+				},
+				"MID_Part":
+				{
+					"ItemStaticRow": "",
+					"Properties": [],
+					"Stats": [],
+					"ID": ""
+				},
+				"BTM_Part":
+				{
+					"ItemStaticRow": "",
+					"Properties": [],
+					"Stats": [],
+					"ID": ""
+				}
+			},
+			"MetaItems": [],
+			"AssociatedProspect":
+			{
+				"ProspectID": "Arda",
+				"ClaimedAccountID": "76561199323658734",
+				"ClaimedAccountCharacter": 0,
+				"ProspectDTKey": "Outpost006_Olympus",
+				"FactionMissionDTKey": "",
+				"LobbyName": "",
+				"ExpireTime": -1,
+				"ProspectState": "Active",
+				"AssociatedMembers": [
+					{
+						"AccountName": "XKORP",
+						"CharacterName": "XKORP",
+						"UserID": "76561199323658734",
+						"ChrSlot": 0,
+						"Experience": 0,
+						"Status": "Prospect_Conifer",
+						"Settled": false,
+						"IsCurrentlyPlaying": true
+					},
+					{
+						"AccountName": "ROART13",
+						"CharacterName": "ROART13",
+						"UserID": "76561199654929278",
+						"ChrSlot": 0,
+						"Experience": 0,
+						"Status": "Prospect_Conifer",
+						"Settled": false,
+						"IsCurrentlyPlaying": false
+					}
+				],
+				"Cost": 0,
+				"Reward": 0,
+				"Difficulty": "Medium",
+				"Insurance": false,
+				"NoRespawns": false,
+				"ElapsedTime": 49476,
+				"SelectedDropPoint": 12,
+				"CustomSettings": []
+			},
+			"HostedBy":
+			{
+				"LastHostType": "SteamP2P",
+				"SteamP2PHostId": "76561199323658734",
+				"DedicatedServerIP": "",
+				"CachedServerName": ""
+			},
+			"bInsured": false,
+			"bSettled": false,
+			"LoadoutClaimTime": 1759572911,
+			"ChrSlot": 2,
+			"Guid": "6CF8341A4697BFECE87E86A53C91649A"
+		}
+	]
+}

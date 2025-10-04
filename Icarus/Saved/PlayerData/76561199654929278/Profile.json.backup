@@ -1,0 +1,30 @@
+{
+	"UserID": "76561199654929278",
+	"MetaResources": [
+		{
+			"MetaRow": "Refund",
+			"Count": 800
+		},
+		{
+			"MetaRow": "Exotic1",
+			"Count": 800
+		},
+		{
+			"MetaRow": "Credits",
+			"Count": 800
+		}
+	],
+	"UnlockedFlags": [ 5 ],
+	"Talents": [
+		{
+			"RowName": "Workshop_Survival_Backpack",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Envirosuit",
+			"Rank": 1
+		}
+	],
+	"NextChrSlot": 1,
+	"DataVersion": 4
+}

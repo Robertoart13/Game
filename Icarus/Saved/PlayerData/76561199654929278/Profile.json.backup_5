@@ -1,0 +1,13 @@
+{
+	"UserID": "76561199654929278",
+	"MetaResources": [
+		{
+			"MetaRow": "Refund",
+			"Count": 30
+		}
+	],
+	"UnlockedFlags": [ 5 ],
+	"Talents": [],
+	"NextChrSlot": 1,
+	"DataVersion": 4
+}
