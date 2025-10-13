@@ -332,77 +332,436 @@
 			},
 			"TimeCompleted": "2025.10.04-21.43.16",
 			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "IronMined200",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.04-23.04.30",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "MeatCollected100",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.04-23.25.24",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "WoodCollected1000",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.06-04.35.00",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "LeatherCollected500",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.06-05.00.18",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "TimeSurvivedForest15",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.06-06.42.36",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "WolvesKilled10",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.06-07.18.06",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "SpearKills50",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.06-07.26.39",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "BoarsKilled20",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.06-08.37.30",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "BoneCollected1000",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.06-08.57.21",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "StoneBuildingsCrafted20",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.06-09.43.35",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "AllBlueprintsUnlockedTier1",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.07-23.29.08",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "IronMined500",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.08-00.57.29",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "TimeSurvived20",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.08-00.58.02",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "StruckByLightning1",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.08-01.28.41",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "TimeSurvivedForest20",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.08-02.10.05",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "CriticalHitKills50",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.08-03.08.18",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "VoxelsHit1000",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.08-05.00.06",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "DistanceTraveled100",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.08-06.00.08",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "DistanceTraveledForest100",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.08-06.26.46",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "DeerKilled10",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.09-02.30.42",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "Lose80percHealth",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.09-03.37.46",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "LeatherCollected1000",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.09-04.00.55",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "FoodConsumed1000",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.11-08.13.46",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "CaveWormsKilled10",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.12-07.19.26",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "IronMined1000",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.12-07.56.05",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "PrimeMeatCollected100",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.12-08.16.30",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "TreesFelled50",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.12-09.06.04",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "CreaturesSkinned100",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.12-09.33.31",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "StoneMined10000",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.12-09.38.47",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "DistanceTraveledArctic10",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.12-10.16.03",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "ArrowsFired100",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.12-10.17.13",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "FurCollected500",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.12-10.17.38",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "CopperMined200",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.13-03.42.53",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "MeatCollected500",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.13-04.00.02",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "CoalMined200",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.13-05.05.56",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "SulfurMined200",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.13-05.13.18",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "TimeSurvivedArctic5",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.13-07.35.42",
+			"ProspectID": "Arda"
+		},
+		{
+			"Accolade":
+			{
+				"RowName": "DistanceTraveledArctic25",
+				"DataTableName": "D_Accolades"
+			},
+			"TimeCompleted": "2025.10.13-07.51.43",
+			"ProspectID": "Arda"
 		}
 	],
 	"PlayerTrackers":
 	{
-		"(RowName=\"TimeSurvivedInForest\",DataTableName=\"D_PlayerTrackers\")": 42828,
-		"(RowName=\"TimeSurvived\",DataTableName=\"D_PlayerTrackers\")": 44348,
-		"(RowName=\"BerriesCollected\",DataTableName=\"D_PlayerTrackers\")": 632,
-		"(RowName=\"FibreCollected\",DataTableName=\"D_PlayerTrackers\")": 3888,
-		"(RowName=\"DistanceTraveledInForest\",DataTableName=\"D_PlayerTrackers\")": 51015,
-		"(RowName=\"DistanceTraveled\",DataTableName=\"D_PlayerTrackers\")": 51953,
-		"(RowName=\"FoodConsumed\",DataTableName=\"D_PlayerTrackers\")": 579,
-		"(RowName=\"OxiteMined\",DataTableName=\"D_PlayerTrackers\")": 598,
-		"(RowName=\"VoxelsHit\",DataTableName=\"D_PlayerTrackers\")": 545,
-		"(RowName=\"VoxelsCompleted\",DataTableName=\"D_PlayerTrackers\")": 17,
-		"(RowName=\"StoneMined\",DataTableName=\"D_PlayerTrackers\")": 4276,
-		"(RowName=\"LevelReached\",DataTableName=\"D_PlayerTrackers\")": 15,
-		"(RowName=\"CriticalHits\",DataTableName=\"D_PlayerTrackers\")": 34,
-		"(RowName=\"BoarKills\",DataTableName=\"D_PlayerTrackers\")": 8,
-		"(RowName=\"CreatureKills\",DataTableName=\"D_PlayerTrackers\")": 48,
-		"(RowName=\"AxeKills\",DataTableName=\"D_PlayerTrackers\")": 1,
-		"(RowName=\"MeleeKills\",DataTableName=\"D_PlayerTrackers\")": 41,
-		"(RowName=\"OtherPlayersRevivedCount\",DataTableName=\"D_PlayerTrackers\")": 6,
-		"(RowName=\"DownedCount\",DataTableName=\"D_PlayerTrackers\")": 21,
-		"(RowName=\"RespawnCount\",DataTableName=\"D_PlayerTrackers\")": 14,
-		"(RowName=\"BlueprintsUnlockedT1List\",DataTableName=\"D_PlayerTrackers\")": 51,
-		"(RowName=\"TreesFelled\",DataTableName=\"D_PlayerTrackers\")": 26,
-		"(RowName=\"WoodCollected\",DataTableName=\"D_PlayerTrackers\")": 676,
-		"(RowName=\"LeatherCollected\",DataTableName=\"D_PlayerTrackers\")": 455,
-		"(RowName=\"FurCollected\",DataTableName=\"D_PlayerTrackers\")": 131,
-		"(RowName=\"BoneCollected\",DataTableName=\"D_PlayerTrackers\")": 698,
-		"(RowName=\"MeatCollected\",DataTableName=\"D_PlayerTrackers\")": 93,
-		"(RowName=\"DeployablesCrafted\",DataTableName=\"D_PlayerTrackers\")": 12,
-		"(RowName=\"StealthAttacks\",DataTableName=\"D_PlayerTrackers\")": 16,
-		"(RowName=\"SpearKills\",DataTableName=\"D_PlayerTrackers\")": 38,
-		"(RowName=\"CreaturesSkinned\",DataTableName=\"D_PlayerTrackers\")": 30,
-		"(RowName=\"WolfKills\",DataTableName=\"D_PlayerTrackers\")": 8,
-		"(RowName=\"MoaKills\",DataTableName=\"D_PlayerTrackers\")": 11,
-		"(RowName=\"RevivedCount\",DataTableName=\"D_PlayerTrackers\")": 7,
-		"(RowName=\"BabyCreatureKills\",DataTableName=\"D_PlayerTrackers\")": 7,
+		"(RowName=\"TimeSurvivedInForest\",DataTableName=\"D_PlayerTrackers\")": 133611,
+		"(RowName=\"TimeSurvived\",DataTableName=\"D_PlayerTrackers\")": 164153,
+		"(RowName=\"BerriesCollected\",DataTableName=\"D_PlayerTrackers\")": 900,
+		"(RowName=\"FibreCollected\",DataTableName=\"D_PlayerTrackers\")": 15247,
+		"(RowName=\"DistanceTraveledInForest\",DataTableName=\"D_PlayerTrackers\")": 165600,
+		"(RowName=\"DistanceTraveled\",DataTableName=\"D_PlayerTrackers\")": 200620,
+		"(RowName=\"FoodConsumed\",DataTableName=\"D_PlayerTrackers\")": 1133,
+		"(RowName=\"OxiteMined\",DataTableName=\"D_PlayerTrackers\")": 714,
+		"(RowName=\"VoxelsHit\",DataTableName=\"D_PlayerTrackers\")": 1712,
+		"(RowName=\"VoxelsCompleted\",DataTableName=\"D_PlayerTrackers\")": 93,
+		"(RowName=\"StoneMined\",DataTableName=\"D_PlayerTrackers\")": 10695,
+		"(RowName=\"LevelReached\",DataTableName=\"D_PlayerTrackers\")": 37,
+		"(RowName=\"CriticalHits\",DataTableName=\"D_PlayerTrackers\")": 147,
+		"(RowName=\"BoarKills\",DataTableName=\"D_PlayerTrackers\")": 25,
+		"(RowName=\"CreatureKills\",DataTableName=\"D_PlayerTrackers\")": 224,
+		"(RowName=\"AxeKills\",DataTableName=\"D_PlayerTrackers\")": 3,
+		"(RowName=\"MeleeKills\",DataTableName=\"D_PlayerTrackers\")": 147,
+		"(RowName=\"OtherPlayersRevivedCount\",DataTableName=\"D_PlayerTrackers\")": 7,
+		"(RowName=\"DownedCount\",DataTableName=\"D_PlayerTrackers\")": 40,
+		"(RowName=\"RespawnCount\",DataTableName=\"D_PlayerTrackers\")": 19,
+		"(RowName=\"BlueprintsUnlockedT1List\",DataTableName=\"D_PlayerTrackers\")": 52,
+		"(RowName=\"TreesFelled\",DataTableName=\"D_PlayerTrackers\")": 56,
+		"(RowName=\"WoodCollected\",DataTableName=\"D_PlayerTrackers\")": 1966,
+		"(RowName=\"LeatherCollected\",DataTableName=\"D_PlayerTrackers\")": 1763,
+		"(RowName=\"FurCollected\",DataTableName=\"D_PlayerTrackers\")": 569,
+		"(RowName=\"BoneCollected\",DataTableName=\"D_PlayerTrackers\")": 2578,
+		"(RowName=\"MeatCollected\",DataTableName=\"D_PlayerTrackers\")": 560,
+		"(RowName=\"DeployablesCrafted\",DataTableName=\"D_PlayerTrackers\")": 33,
+		"(RowName=\"StealthAttacks\",DataTableName=\"D_PlayerTrackers\")": 23,
+		"(RowName=\"SpearKills\",DataTableName=\"D_PlayerTrackers\")": 130,
+		"(RowName=\"CreaturesSkinned\",DataTableName=\"D_PlayerTrackers\")": 116,
+		"(RowName=\"WolfKills\",DataTableName=\"D_PlayerTrackers\")": 62,
+		"(RowName=\"MoaKills\",DataTableName=\"D_PlayerTrackers\")": 26,
+		"(RowName=\"RevivedCount\",DataTableName=\"D_PlayerTrackers\")": 21,
+		"(RowName=\"BabyCreatureKills\",DataTableName=\"D_PlayerTrackers\")": 18,
 		"(RowName=\"StealthCriticalKills\",DataTableName=\"D_PlayerTrackers\")": 9,
-		"(RowName=\"WoodBuildingsCrafted\",DataTableName=\"D_PlayerTrackers\")": 104,
-		"(RowName=\"BuildingsCrafted\",DataTableName=\"D_PlayerTrackers\")": 116,
-		"(RowName=\"FiresExtinguished\",DataTableName=\"D_PlayerTrackers\")": 2,
-		"(RowName=\"BuffaloKills\",DataTableName=\"D_PlayerTrackers\")": 5,
-		"(RowName=\"KnifeKills\",DataTableName=\"D_PlayerTrackers\")": 1,
-		"(RowName=\"ArrowsFired\",DataTableName=\"D_PlayerTrackers\")": 15,
-		"(RowName=\"ChamoisKills\",DataTableName=\"D_PlayerTrackers\")": 2,
-		"(RowName=\"BowKills\",DataTableName=\"D_PlayerTrackers\")": 1,
-		"(RowName=\"RangedKills\",DataTableName=\"D_PlayerTrackers\")": 1,
-		"(RowName=\"DeerKills\",DataTableName=\"D_PlayerTrackers\")": 5,
-		"(RowName=\"PrimeMeatCollected\",DataTableName=\"D_PlayerTrackers\")": 19,
-		"(RowName=\"SilicaMined\",DataTableName=\"D_PlayerTrackers\")": 32,
-		"(RowName=\"NightsSlept\",DataTableName=\"D_PlayerTrackers\")": 7,
-		"(RowName=\"DistanceTraveledInCaves\",DataTableName=\"D_PlayerTrackers\")": 938,
-		"(RowName=\"TimeSurvivedInCaves\",DataTableName=\"D_PlayerTrackers\")": 1520,
-		"(RowName=\"CaveWormKills\",DataTableName=\"D_PlayerTrackers\")": 3,
-		"(RowName=\"CopperMined\",DataTableName=\"D_PlayerTrackers\")": 13,
-		"(RowName=\"CoalMined\",DataTableName=\"D_PlayerTrackers\")": 20,
-		"(RowName=\"IronMined\",DataTableName=\"D_PlayerTrackers\")": 84,
-		"(RowName=\"BabyDeerKills\",DataTableName=\"D_PlayerTrackers\")": 1,
+		"(RowName=\"WoodBuildingsCrafted\",DataTableName=\"D_PlayerTrackers\")": 143,
+		"(RowName=\"BuildingsCrafted\",DataTableName=\"D_PlayerTrackers\")": 187,
+		"(RowName=\"FiresExtinguished\",DataTableName=\"D_PlayerTrackers\")": 9,
+		"(RowName=\"BuffaloKills\",DataTableName=\"D_PlayerTrackers\")": 18,
+		"(RowName=\"KnifeKills\",DataTableName=\"D_PlayerTrackers\")": 7,
+		"(RowName=\"ArrowsFired\",DataTableName=\"D_PlayerTrackers\")": 219,
+		"(RowName=\"ChamoisKills\",DataTableName=\"D_PlayerTrackers\")": 9,
+		"(RowName=\"BowKills\",DataTableName=\"D_PlayerTrackers\")": 48,
+		"(RowName=\"RangedKills\",DataTableName=\"D_PlayerTrackers\")": 48,
+		"(RowName=\"DeerKills\",DataTableName=\"D_PlayerTrackers\")": 13,
+		"(RowName=\"PrimeMeatCollected\",DataTableName=\"D_PlayerTrackers\")": 144,
+		"(RowName=\"SilicaMined\",DataTableName=\"D_PlayerTrackers\")": 110,
+		"(RowName=\"NightsSlept\",DataTableName=\"D_PlayerTrackers\")": 35,
+		"(RowName=\"DistanceTraveledInCaves\",DataTableName=\"D_PlayerTrackers\")": 5769,
+		"(RowName=\"TimeSurvivedInCaves\",DataTableName=\"D_PlayerTrackers\")": 8057,
+		"(RowName=\"CaveWormKills\",DataTableName=\"D_PlayerTrackers\")": 21,
+		"(RowName=\"CopperMined\",DataTableName=\"D_PlayerTrackers\")": 312,
+		"(RowName=\"CoalMined\",DataTableName=\"D_PlayerTrackers\")": 353,
+		"(RowName=\"IronMined\",DataTableName=\"D_PlayerTrackers\")": 1787,
+		"(RowName=\"BabyDeerKills\",DataTableName=\"D_PlayerTrackers\")": 2,
 		"(RowName=\"ShieldResist\",DataTableName=\"D_PlayerTrackers\")": 149,
-		"(RowName=\"BlueprintsUnlockedT2List\",DataTableName=\"D_PlayerTrackers\")": 48,
-		"(RowName=\"SulfurMined\",DataTableName=\"D_PlayerTrackers\")": 66,
-		"(RowName=\"TimeSurvivedInOutpost\",DataTableName=\"D_PlayerTrackers\")": 1363,
+		"(RowName=\"BlueprintsUnlockedT2List\",DataTableName=\"D_PlayerTrackers\")": 125,
+		"(RowName=\"SulfurMined\",DataTableName=\"D_PlayerTrackers\")": 208,
+		"(RowName=\"TimeSurvivedInOutpost\",DataTableName=\"D_PlayerTrackers\")": 1482,
 		"(RowName=\"OutpostBuildingsPlaced\",DataTableName=\"D_PlayerTrackers\")": 48,
-		"(RowName=\"PickaxeKills\",DataTableName=\"D_PlayerTrackers\")": 1,
+		"(RowName=\"PickaxeKills\",DataTableName=\"D_PlayerTrackers\")": 2,
 		"(RowName=\"ThatchBuildingsCrafted\",DataTableName=\"D_PlayerTrackers\")": 9,
-		"(RowName=\"BearKills\",DataTableName=\"D_PlayerTrackers\")": 1,
-		"(RowName=\"ExoticsEarned\",DataTableName=\"D_PlayerTrackers\")": 27,
-		"(RowName=\"CreditsEarned\",DataTableName=\"D_PlayerTrackers\")": 215,
-		"(RowName=\"CreaturesTamed\",DataTableName=\"D_PlayerTrackers\")": 1
+		"(RowName=\"BearKills\",DataTableName=\"D_PlayerTrackers\")": 2,
+		"(RowName=\"ExoticsEarned\",DataTableName=\"D_PlayerTrackers\")": 314,
+		"(RowName=\"CreditsEarned\",DataTableName=\"D_PlayerTrackers\")": 2110,
+		"(RowName=\"CreaturesTamed\",DataTableName=\"D_PlayerTrackers\")": 6,
+		"(RowName=\"OlympusDynamicMissionsComplete\",DataTableName=\"D_PlayerTrackers\")": 1,
+		"(RowName=\"StoneBuildingsCrafted\",DataTableName=\"D_PlayerTrackers\")": 32,
+		"(RowName=\"TitaniumMined\",DataTableName=\"D_PlayerTrackers\")": 30,
+		"(RowName=\"StruckByLightningCount\",DataTableName=\"D_PlayerTrackers\")": 1,
+		"(RowName=\"BlueprintsUnlockedT3List\",DataTableName=\"D_PlayerTrackers\")": 92,
+		"(RowName=\"PumpkinHarvested\",DataTableName=\"D_PlayerTrackers\")": 4160,
+		"(RowName=\"WatermelonHarvested\",DataTableName=\"D_PlayerTrackers\")": 793,
+		"(RowName=\"BlueprintsUnlockedT4List\",DataTableName=\"D_PlayerTrackers\")": 109,
+		"(RowName=\"DistanceTraveledInArctic\",DataTableName=\"D_PlayerTrackers\")": 26959,
+		"(RowName=\"TimeSurvivedInArctic\",DataTableName=\"D_PlayerTrackers\")": 21201,
+		"(RowName=\"MammothKills\",DataTableName=\"D_PlayerTrackers\")": 2,
+		"(RowName=\"LeopardKills\",DataTableName=\"D_PlayerTrackers\")": 6,
+		"(RowName=\"RabbitKills\",DataTableName=\"D_PlayerTrackers\")": 3,
+		"(RowName=\"DistanceTraveledInDesert\",DataTableName=\"D_PlayerTrackers\")": 2292,
+		"(RowName=\"TimeSurvivedInDesert\",DataTableName=\"D_PlayerTrackers\")": 1284,
+		"(RowName=\"LionKills\",DataTableName=\"D_PlayerTrackers\")": 1,
+		"(RowName=\"ResourcePacksRequested\",DataTableName=\"D_PlayerTrackers\")": 1
 	},
 	"PlayerTaskListTrackers":
 	{
@@ -411,7 +770,9 @@
 			"CompletedTasks": [
 				"Arctic",
 				"Riverlands",
-				"Conifer"
+				"Conifer",
+				"Desert",
+				"DesertCanyons"
 			]
 		},
 		"(RowName=\"PlantTypesCollectedList\",DataTableName=\"D_PlayerTrackers\")":
@@ -429,7 +790,10 @@
 				"Bean",
 				"Carrot",
 				"Yeast",
-				"WildTea"
+				"WildTea",
+				"Corn",
+				"Reed_Flower",
+				"Mushroom"
 			]
 		},
 		"(RowName=\"FishTypesCaughtList\",DataTableName=\"D_PlayerTrackers\")":
@@ -438,14 +802,26 @@
 				"Fish_14",
 				"Fish_02",
 				"Fish_02_Var4",
-				"Fish_09"
+				"Fish_09",
+				"Fish_14_Var4",
+				"Fish_11_Var4",
+				"Fish_03_Var3",
+				"Fish_03"
 			]
 		},
 		"(RowName=\"OreTypesMinedList\",DataTableName=\"D_PlayerTrackers\")":
 		{
 			"CompletedTasks": [
 				"Copper_Ore",
-				"Metal_Ore"
+				"Metal_Ore",
+				"Gold_Ore",
+				"Titanium_Ore"
+			]
+		},
+		"(RowName=\"FoodsCraftedList\",DataTableName=\"D_PlayerTrackers\")":
+		{
+			"CompletedTasks": [
+				"Food_Creamed_Corn"
 			]
 		}
 	}

@@ -85,6 +85,390 @@
 					{
 						"GameplayTags": []
 					}
+				},
+				{
+					"ItemStaticData":
+					{
+						"RowName": "Radar_Meta",
+						"DataTableName": "D_ItemsStatic"
+					},
+					"ItemDynamicData": [
+						{
+							"PropertyType": "AssociatedItemInventoryId",
+							"Value": 0
+						},
+						{
+							"PropertyType": "AssociatedItemInventorySlot",
+							"Value": 0
+						},
+						{
+							"PropertyType": "DynamicState",
+							"Value": 0
+						},
+						{
+							"PropertyType": "GunCurrentMagSize",
+							"Value": 0
+						},
+						{
+							"PropertyType": "CurrentAmmoType",
+							"Value": 0
+						},
+						{
+							"PropertyType": "BuildingVariation",
+							"Value": 0
+						},
+						{
+							"PropertyType": "ItemableStack",
+							"Value": 1
+						},
+						{
+							"PropertyType": "Durability",
+							"Value": 5000
+						}
+					],
+					"ItemCustomStats": [],
+					"CustomProperties":
+					{
+						"StaticWorldStats": [],
+						"StaticWorldHeldStats": [],
+						"Stats": [],
+						"Alterations": [],
+						"LivingItemSlots": []
+					},
+					"DatabaseGUID": "F27E21E0447C43A2BC0A79895B8891FF",
+					"ItemOwnerLookupId": -1,
+					"RuntimeTags":
+					{
+						"GameplayTags": []
+					}
+				},
+				{
+					"ItemStaticData":
+					{
+						"RowName": "Carbon_Head",
+						"DataTableName": "D_ItemsStatic"
+					},
+					"ItemDynamicData": [
+						{
+							"PropertyType": "ItemableStack",
+							"Value": 1
+						},
+						{
+							"PropertyType": "Durability",
+							"Value": 7500
+						}
+					],
+					"ItemCustomStats": [],
+					"CustomProperties":
+					{
+						"StaticWorldStats": [],
+						"StaticWorldHeldStats": [],
+						"Stats": [],
+						"Alterations": [],
+						"LivingItemSlots": []
+					},
+					"DatabaseGUID": "1EE2142748C7D4FF1F9D17A939AA0D3A",
+					"ItemOwnerLookupId": -1,
+					"RuntimeTags":
+					{
+						"GameplayTags": []
+					}
+				},
+				{
+					"ItemStaticData":
+					{
+						"RowName": "Meta_Pickaxe_Printed",
+						"DataTableName": "D_ItemsStatic"
+					},
+					"ItemDynamicData": [
+						{
+							"PropertyType": "AssociatedItemInventoryId",
+							"Value": 0
+						},
+						{
+							"PropertyType": "AssociatedItemInventorySlot",
+							"Value": 0
+						},
+						{
+							"PropertyType": "DynamicState",
+							"Value": 0
+						},
+						{
+							"PropertyType": "GunCurrentMagSize",
+							"Value": 0
+						},
+						{
+							"PropertyType": "CurrentAmmoType",
+							"Value": 0
+						},
+						{
+							"PropertyType": "BuildingVariation",
+							"Value": 0
+						},
+						{
+							"PropertyType": "ItemableStack",
+							"Value": 1
+						},
+						{
+							"PropertyType": "Durability",
+							"Value": 30000
+						}
+					],
+					"ItemCustomStats": [],
+					"CustomProperties":
+					{
+						"StaticWorldStats": [],
+						"StaticWorldHeldStats": [],
+						"Stats": [
+							{
+								"Stat":
+								{
+									"Value": "ToolType_Enum"
+								},
+								"Value": 2
+							}
+						],
+						"Alterations": [],
+						"LivingItemSlots": []
+					},
+					"DatabaseGUID": "4AC35CFC4936EFE8B643E5AA9173FB05",
+					"ItemOwnerLookupId": -1,
+					"RuntimeTags":
+					{
+						"GameplayTags": []
+					}
+				},
+				{
+					"ItemStaticData":
+					{
+						"RowName": "Meta_Bramble_Seed",
+						"DataTableName": "D_ItemsStatic"
+					},
+					"ItemDynamicData": [
+						{
+							"PropertyType": "ItemableStack",
+							"Value": 1
+						}
+					],
+					"ItemCustomStats": [],
+					"CustomProperties":
+					{
+						"StaticWorldStats": [],
+						"StaticWorldHeldStats": [],
+						"Stats": [],
+						"Alterations": [],
+						"LivingItemSlots": []
+					},
+					"DatabaseGUID": "71D85D9646380CCBF526E886B96AC092",
+					"ItemOwnerLookupId": -1,
+					"RuntimeTags":
+					{
+						"GameplayTags": []
+					}
+				},
+				{
+					"ItemStaticData":
+					{
+						"RowName": "Meta_Tomato_Seed",
+						"DataTableName": "D_ItemsStatic"
+					},
+					"ItemDynamicData": [
+						{
+							"PropertyType": "ItemableStack",
+							"Value": 1
+						}
+					],
+					"ItemCustomStats": [],
+					"CustomProperties":
+					{
+						"StaticWorldStats": [],
+						"StaticWorldHeldStats": [],
+						"Stats": [],
+						"Alterations": [],
+						"LivingItemSlots": []
+					},
+					"DatabaseGUID": "A22FA4E247F6B28D4A9253B00500FFC8",
+					"ItemOwnerLookupId": -1,
+					"RuntimeTags":
+					{
+						"GameplayTags": []
+					}
+				},
+				{
+					"ItemStaticData":
+					{
+						"RowName": "Meta_Coconut_Seed",
+						"DataTableName": "D_ItemsStatic"
+					},
+					"ItemDynamicData": [
+						{
+							"PropertyType": "ItemableStack",
+							"Value": 1
+						}
+					],
+					"ItemCustomStats": [],
+					"CustomProperties":
+					{
+						"StaticWorldStats": [],
+						"StaticWorldHeldStats": [],
+						"Stats": [],
+						"Alterations": [],
+						"LivingItemSlots": []
+					},
+					"DatabaseGUID": "0C8FA85B4091A6976F7B66B0617F59B4",
+					"ItemOwnerLookupId": -1,
+					"RuntimeTags":
+					{
+						"GameplayTags": []
+					}
+				},
+				{
+					"ItemStaticData":
+					{
+						"RowName": "Meta_SugarCane_Seed",
+						"DataTableName": "D_ItemsStatic"
+					},
+					"ItemDynamicData": [
+						{
+							"PropertyType": "ItemableStack",
+							"Value": 1
+						}
+					],
+					"ItemCustomStats": [],
+					"CustomProperties":
+					{
+						"StaticWorldStats": [],
+						"StaticWorldHeldStats": [],
+						"Stats": [],
+						"Alterations": [],
+						"LivingItemSlots": []
+					},
+					"DatabaseGUID": "AA0ECA764ED834CEA6F48B918EAC7615",
+					"ItemOwnerLookupId": -1,
+					"RuntimeTags":
+					{
+						"GameplayTags": []
+					}
+				},
+				{
+					"ItemStaticData":
+					{
+						"RowName": "Biofuel_Can_Meta",
+						"DataTableName": "D_ItemsStatic"
+					},
+					"ItemDynamicData": [
+						{
+							"PropertyType": "Fillable_Type",
+							"Value": 3
+						},
+						{
+							"PropertyType": "Fillable_StoredUnits",
+							"Value": 10000
+						},
+						{
+							"PropertyType": "AssociatedItemInventoryId",
+							"Value": 0
+						},
+						{
+							"PropertyType": "AssociatedItemInventorySlot",
+							"Value": 0
+						},
+						{
+							"PropertyType": "DynamicState",
+							"Value": 0
+						},
+						{
+							"PropertyType": "GunCurrentMagSize",
+							"Value": 0
+						},
+						{
+							"PropertyType": "CurrentAmmoType",
+							"Value": 0
+						},
+						{
+							"PropertyType": "BuildingVariation",
+							"Value": 0
+						},
+						{
+							"PropertyType": "MillijoulesRemaining",
+							"Value": 100000
+						},
+						{
+							"PropertyType": "ItemableStack",
+							"Value": 1
+						}
+					],
+					"ItemCustomStats": [],
+					"CustomProperties":
+					{
+						"StaticWorldStats": [],
+						"StaticWorldHeldStats": [],
+						"Stats": [],
+						"Alterations": [],
+						"LivingItemSlots": []
+					},
+					"DatabaseGUID": "09ACFB97475D6F754FFA1BB47E61D2B2",
+					"ItemOwnerLookupId": -1,
+					"RuntimeTags":
+					{
+						"GameplayTags": []
+					}
+				},
+				{
+					"ItemStaticData":
+					{
+						"RowName": "Workshop_Purification_Tablet",
+						"DataTableName": "D_ItemsStatic"
+					},
+					"ItemDynamicData": [
+						{
+							"PropertyType": "ItemableStack",
+							"Value": 1
+						}
+					],
+					"ItemCustomStats": [],
+					"CustomProperties":
+					{
+						"StaticWorldStats": [],
+						"StaticWorldHeldStats": [],
+						"Stats": [],
+						"Alterations": [],
+						"LivingItemSlots": []
+					},
+					"DatabaseGUID": "218F3AB34D1542F5C69D9FA6CAE9BB2D",
+					"ItemOwnerLookupId": -1,
+					"RuntimeTags":
+					{
+						"GameplayTags": []
+					}
+				},
+				{
+					"ItemStaticData":
+					{
+						"RowName": "Meta_Resource_Pack_Gold",
+						"DataTableName": "D_ItemsStatic"
+					},
+					"ItemDynamicData": [
+						{
+							"PropertyType": "ItemableStack",
+							"Value": 1
+						}
+					],
+					"ItemCustomStats": [],
+					"CustomProperties":
+					{
+						"StaticWorldStats": [],
+						"StaticWorldHeldStats": [],
+						"Stats": [],
+						"Alterations": [],
+						"LivingItemSlots": []
+					},
+					"DatabaseGUID": "5FB649C149A0E9C2933C0089E792397B",
+					"ItemOwnerLookupId": -1,
+					"RuntimeTags":
+					{
+						"GameplayTags": []
+					}
 				}
 			],
 			"AssociatedProspect":
@@ -127,107 +511,9 @@
 			},
 			"bInsured": false,
 			"bSettled": false,
-			"LoadoutClaimTime": 1759570170,
+			"LoadoutClaimTime": 1760341599,
 			"ChrSlot": 0,
 			"Guid": "9D9749B349A780B858A7769D3FF19C58"
-		},
-		{
-			"EnviroSuit":
-			{
-				"ItemStaticData":
-				{
-					"RowName": "None",
-					"DataTableName": "D_ItemsStatic"
-				},
-				"ItemDynamicData": [],
-				"ItemCustomStats": [],
-				"CustomProperties":
-				{
-					"StaticWorldStats": [],
-					"StaticWorldHeldStats": [],
-					"Stats": [],
-					"Alterations": [],
-					"LivingItemSlots": []
-				},
-				"DatabaseGUID": "",
-				"ItemOwnerLookupId": -1,
-				"RuntimeTags":
-				{
-					"GameplayTags": []
-				}
-			},
-			"Dropship":
-			{
-				"Name": "",
-				"Type": "DropshipType_UndefinedID",
-				"DropshipID": 0,
-				"InUse": false,
-				"TOP_Part":
-				{
-					"ItemStaticRow": "",
-					"Properties": [],
-					"Stats": [],
-					"ID": ""
-				},
-				"MID_Part":
-				{
-					"ItemStaticRow": "",
-					"Properties": [],
-					"Stats": [],
-					"ID": ""
-				},
-				"BTM_Part":
-				{
-					"ItemStaticRow": "",
-					"Properties": [],
-					"Stats": [],
-					"ID": ""
-				}
-			},
-			"MetaItems": [],
-			"AssociatedProspect":
-			{
-				"ProspectID": "ROART",
-				"ClaimedAccountID": "76561199654929278",
-				"ClaimedAccountCharacter": 0,
-				"ProspectDTKey": "Outpost002_Forest",
-				"FactionMissionDTKey": "None",
-				"LobbyName": "",
-				"ExpireTime": -1,
-				"ProspectState": "Active",
-				"AssociatedMembers": [
-					{
-						"AccountName": "ROART13",
-						"CharacterName": "ROART13",
-						"UserID": "76561199654929278",
-						"ChrSlot": 0,
-						"Experience": 368701,
-						"Status": "Prospect_Conifer",
-						"Settled": false,
-						"IsCurrentlyPlaying": false
-					}
-				],
-				"Cost": 0,
-				"Reward": 0,
-				"Difficulty": "Easy",
-				"Insurance": false,
-				"NoRespawns": false,
-				"ElapsedTime": 0,
-				"SelectedDropPoint": -1,
-				"CustomSettings": []
-			},
-			"HostedBy":
-			{
-				"LastHostType": "LocalHost",
-				"SteamP2PHostId": "",
-				"DedicatedServerIP": "",
-				"CachedServerName": ""
-			},
-			"bInsured": false,
-			"bSettled": false,
-			"LoadoutClaimTime": 1759558643,
-			"ChrSlot": 0,
-			"Guid": "D735D34346A470132C5E8BAAE56DDBF1"
 		},
 		{
 			"EnviroSuit":

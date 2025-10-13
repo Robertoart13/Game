@@ -1,4 +1,97 @@
 {
 	"InventoryID": "MetaInventoryID_Main",
-	"Items": []
+	"Items": [
+		{
+			"ItemStaticData":
+			{
+				"RowName": "Meta_Backpack_Larkwell_Alpha",
+				"DataTableName": "D_ItemsStatic"
+			},
+			"ItemDynamicData": [
+				{
+					"PropertyType": "ItemableStack",
+					"Value": 1
+				},
+				{
+					"PropertyType": "Durability",
+					"Value": 5500
+				}
+			],
+			"ItemCustomStats": [],
+			"CustomProperties":
+			{
+				"StaticWorldStats": [],
+				"StaticWorldHeldStats": [],
+				"Stats": [],
+				"Alterations": [],
+				"LivingItemSlots": []
+			},
+			"DatabaseGUID": "4D5A0CB24E1F95A0F9B79488946A8658",
+			"ItemOwnerLookupId": -1,
+			"RuntimeTags":
+			{
+				"GameplayTags": []
+			}
+		},
+		{
+			"ItemStaticData":
+			{
+				"RowName": "Workshop_Chicken",
+				"DataTableName": "D_ItemsStatic"
+			},
+			"ItemDynamicData": [
+				{
+					"PropertyType": "AssociatedItemInventoryId",
+					"Value": 0
+				},
+				{
+					"PropertyType": "AssociatedItemInventorySlot",
+					"Value": 0
+				},
+				{
+					"PropertyType": "DynamicState",
+					"Value": 0
+				},
+				{
+					"PropertyType": "GunCurrentMagSize",
+					"Value": 0
+				},
+				{
+					"PropertyType": "CurrentAmmoType",
+					"Value": 0
+				},
+				{
+					"PropertyType": "BuildingVariation",
+					"Value": 0
+				},
+				{
+					"PropertyType": "TransmutableUnits",
+					"Value": 5000
+				},
+				{
+					"PropertyType": "ItemableStack",
+					"Value": 100
+				},
+				{
+					"PropertyType": "Durability",
+					"Value": 5500
+				}
+			],
+			"ItemCustomStats": [],
+			"CustomProperties":
+			{
+				"StaticWorldStats": [],
+				"StaticWorldHeldStats": [],
+				"Stats": [],
+				"Alterations": [],
+				"LivingItemSlots": []
+			},
+			"DatabaseGUID": "2D03415D4BE5F0F819C4C1AB271414E9",
+			"ItemOwnerLookupId": -1,
+			"RuntimeTags":
+			{
+				"GameplayTags": []
+			}
+		}
+	]
 }

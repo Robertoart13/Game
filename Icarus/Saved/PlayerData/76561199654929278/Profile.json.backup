@@ -7,11 +7,11 @@
 		},
 		{
 			"MetaRow": "Exotic1",
-			"Count": 800
+			"Count": 525
 		},
 		{
 			"MetaRow": "Credits",
-			"Count": 800
+			"Count": 130
 		}
 	],
 	"UnlockedFlags": [ 5 ],
@@ -22,6 +22,58 @@
 		},
 		{
 			"RowName": "Workshop_Envirosuit",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Meta_Radar",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Larkwell_Backpack_Alpha",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Carbon_Head",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Pickaxe_Shengong",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Seed_Tomato",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Seed_Bramble",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Seed_Coconut",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Seed_SugarCane",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Meta_Biofuel",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Creature_Chicken",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Envirosuit_6",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Purification_Tablet",
+			"Rank": 1
+		},
+		{
+			"RowName": "Workshop_Resource_Pack_Gold",
 			"Rank": 1
 		}
 	],

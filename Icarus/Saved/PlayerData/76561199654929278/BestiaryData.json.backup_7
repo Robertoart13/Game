@@ -6,7 +6,7 @@
 				"RowName": "Wild_Boar",
 				"DataTableName": "D_BestiaryData"
 			},
-			"NumPoints": 49
+			"NumPoints": 144
 		},
 		{
 			"BestiaryGroup":
@@ -14,7 +14,7 @@
 				"RowName": "Moa",
 				"DataTableName": "D_BestiaryData"
 			},
-			"NumPoints": 56
+			"NumPoints": 298
 		},
 		{
 			"BestiaryGroup":
@@ -22,7 +22,7 @@
 				"RowName": "Buffalo",
 				"DataTableName": "D_BestiaryData"
 			},
-			"NumPoints": 18
+			"NumPoints": 156
 		},
 		{
 			"BestiaryGroup":
@@ -30,7 +30,7 @@
 				"RowName": "Forest_Wolf",
 				"DataTableName": "D_BestiaryData"
 			},
-			"NumPoints": 50
+			"NumPoints": 165
 		},
 		{
 			"BestiaryGroup":
@@ -38,7 +38,7 @@
 				"RowName": "Horse",
 				"DataTableName": "D_BestiaryData"
 			},
-			"NumPoints": 24
+			"NumPoints": 133
 		},
 		{
 			"BestiaryGroup":
@@ -46,7 +46,7 @@
 				"RowName": "Pronghorn",
 				"DataTableName": "D_BestiaryData"
 			},
-			"NumPoints": 5
+			"NumPoints": 45
 		},
 		{
 			"BestiaryGroup":
@@ -54,7 +54,7 @@
 				"RowName": "Forest_Deer",
 				"DataTableName": "D_BestiaryData"
 			},
-			"NumPoints": 13
+			"NumPoints": 73
 		},
 		{
 			"BestiaryGroup":
@@ -62,7 +62,7 @@
 				"RowName": "Caveworm",
 				"DataTableName": "D_BestiaryData"
 			},
-			"NumPoints": 6
+			"NumPoints": 45
 		},
 		{
 			"BestiaryGroup":
@@ -70,7 +70,87 @@
 				"RowName": "Baby_Deer",
 				"DataTableName": "D_BestiaryData"
 			},
-			"NumPoints": 3
+			"NumPoints": 10
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Bear",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 44
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Chamios",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 12
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Bee",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 12
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Snow_Wolf",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 120
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Mammoth",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 13
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Rabbit",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 14
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Arctic_Scorpion",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 14
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Arctic_Bat",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 21
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Snow_Leopard",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 34
+		},
+		{
+			"BestiaryGroup":
+			{
+				"RowName": "Arctic_Moa",
+				"DataTableName": "D_BestiaryData"
+			},
+			"NumPoints": 42
 		}
 	],
 	"FishTracking": [
@@ -80,10 +160,10 @@
 				"RowName": "Fish_14",
 				"DataTableName": "D_FishData"
 			},
-			"MaxQuality": 33,
-			"MaxWeight": 4205,
-			"MaxLength": 327,
-			"CaughtCount": 3
+			"MaxQuality": 42,
+			"MaxWeight": 5915,
+			"MaxLength": 456,
+			"CaughtCount": 5
 		},
 		{
 			"FishRow":
@@ -91,10 +171,10 @@
 				"RowName": "Fish_02",
 				"DataTableName": "D_FishData"
 			},
-			"MaxQuality": 32,
-			"MaxWeight": 4205,
-			"MaxLength": 325,
-			"CaughtCount": 5
+			"MaxQuality": 40,
+			"MaxWeight": 5440,
+			"MaxLength": 634,
+			"CaughtCount": 9
 		},
 		{
 			"FishRow":
@@ -102,10 +182,10 @@
 				"RowName": "Fish_02_Var4",
 				"DataTableName": "D_FishData"
 			},
-			"MaxQuality": 25,
-			"MaxWeight": 3065,
-			"MaxLength": 297,
-			"CaughtCount": 2
+			"MaxQuality": 42,
+			"MaxWeight": 5915,
+			"MaxLength": 585,
+			"CaughtCount": 11
 		},
 		{
 			"FishRow":
@@ -113,10 +193,21 @@
 				"RowName": "Fish_09",
 				"DataTableName": "D_FishData"
 			},
-			"MaxQuality": 30,
+			"MaxQuality": 38,
 			"MaxWeight": 6010,
-			"MaxLength": 538,
-			"CaughtCount": 5
+			"MaxLength": 662,
+			"CaughtCount": 6
+		},
+		{
+			"FishRow":
+			{
+				"RowName": "Fish_14_Var4",
+				"DataTableName": "D_FishData"
+			},
+			"MaxQuality": 36,
+			"MaxWeight": 4300,
+			"MaxLength": 319,
+			"CaughtCount": 2
 		}
 	]
 }
